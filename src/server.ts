@@ -1,5 +1,6 @@
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js'
 import { z } from 'zod'
+import packageMetadata from '../package.json'
 import { PathSandbox } from './utils/path-sandbox'
 import { activeGameId, assetsPath } from './utils/env'
 import { getBannerlordToolsetMode } from './utils/bannerlord-toolset'
@@ -47,7 +48,7 @@ const bannerlordToolsetMode = getBannerlordToolsetMode()
 
 export const server = new McpServer({
   name: 'bannerlord-sage',
-  version: '1.0.0',
+  version: packageMetadata.version,
 })
 
 registerBannerlordEditorTools(server, bannerlordToolsetMode)

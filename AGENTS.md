@@ -158,6 +158,7 @@ Quality bar for each memory:
 
 ## If You Are An AI Agent
 
+- For Bannerlord map or scene creation, read and follow `.agents/skills/bannerlord-map-creation/SKILL.md`. Distill the user's map-making guidance into the skill as described there.
 - Prefer using the repo's real scripts instead of inventing new setup steps
 - Prefer placeholder paths in docs and examples
 - Explain clearly that `workspaceRoot?` means an optional local workspace path

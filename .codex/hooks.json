@@ -1,0 +1,19 @@
+{
+  "description": "Summarize Bannerlord map-making lessons before context compaction.",
+  "hooks": {
+    "PreCompact": [
+      {
+        "matcher": "^(auto|manual)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$HOME/.codex/tools/bannerlord-map-precompact/precompact.py\"",
+            "commandWindows": "& \"$env:USERPROFILE/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe\" \"$env:USERPROFILE/.codex/tools/bannerlord-map-precompact/precompact.py\"",
+            "timeout": 240,
+            "statusMessage": "整理地图制作知识到项目技能"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -34,7 +34,7 @@ BannerlordSage 包含基于 Vortex 的 RimSage 演化而来的工作。
 
 ## 工具总览
 
-BannerlordSage 共提供 **49 个工具**，分两个入口：
+BannerlordSage 共提供 **53 个工具**，分两个入口：
 
 | 入口 | 工具数 | 说明 |
 |------|--------|------|
